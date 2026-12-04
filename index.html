@@ -335,8 +335,9 @@ function createStopMap(root) {
     if(otterState===state)return;
     clearTimeout(otterTransition);
     otterTransition=null;
+    const previousState=otterState;
     otterState=state;
-    if(state!=="sleep"&&!reducedMotion.matches){
+    if((state!=="sleep"||previousState==="run")&&!reducedMotion.matches){
       const transition=state==="stand"?"flip":"spin";
       otter.dataset.state=transition;
       otterTransition=setTimeout(()=>{
