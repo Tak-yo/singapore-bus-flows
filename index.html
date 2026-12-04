@@ -327,7 +327,7 @@ function createStopMap(root) {
     root.dataset.visibleStops=String(visible.length);
   }
   function updateOtter(){
-    const state=pinned?"stand":hovered?"run":"sleep";
+    const state=pinned||hovered?"stand":"sleep";
     const heading=(pinned||hovered?stopDetails:busiest).querySelector(".selected-stop-heading");
     if(otter.parentElement!==heading)heading.append(otter);
     if(otterState===state)return;
