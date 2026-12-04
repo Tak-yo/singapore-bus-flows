@@ -185,7 +185,7 @@ async function outgoingTrips(code, key) {
       const destination=codeText(packed.getUint32(pointer,true));
       const trips=packed.getUint32(pointer+4,true);
       total+=trips;
-      if(rows.length<5)rows.push({stop:tripStop(destination),trips});
+      rows.push({stop:tripStop(destination),trips});
     }
   }
   return {rows,total,destinations:index?.size??0};
@@ -365,7 +365,7 @@ function createStopMap(root) {
         ? fmt.format(result.total)+" trips · "+fmt.format(result.destinations)+" destinations"
         : "No outgoing trips recorded for this stop.";
       destinations.hidden=!result.rows.length;
-      destinationList.innerHTML=result.rows.map(({stop,trips})=>
+      destinationList.innerHTML=result.rows.slice(0,5).map(({stop,trips})=>
         "<li><span>"+esc(stop[1]||"Unnamed stop")+" <small>"+esc(stop[0])+"</small></span>"+
         "<strong>"+fmt.format(trips)+"</strong></li>").join("");
       requestDraw();
