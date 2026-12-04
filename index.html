@@ -307,10 +307,10 @@ function createStopMap(root) {
           ctx.setLineDash(shape.length?[]:[6,5]);
           for(const point of shape)ctx.lineTo(...position(point));
           ctx.lineTo(x,y);
-          ctx.strokeStyle="#625400";
+          ctx.strokeStyle="#1e40af";
           ctx.lineWidth=width*1.5;
           ctx.stroke();
-          ctx.strokeStyle="#efff00";
+          ctx.strokeStyle="#3b82f6";
           ctx.lineWidth=width;
           ctx.stroke();
         }
