@@ -21,8 +21,6 @@ footer{display:flex;justify-content:space-between;gap:12px;padding:16px 0 28px;c
 .stop-counts dd{margin:2px 0 0;font-weight:700;font-variant-numeric:tabular-nums}
 .trip-summary{margin:0 0 13px}
 #selected-destinations h3{margin:0;font-size:14px}
-.clear-stop{border:1px solid var(--line);border-radius:6px;padding:5px 8px;background:white;color:var(--red2);font-size:12px;font-weight:700;cursor:pointer}
-.clear-stop:hover{background:var(--soft)}
 .busiest-stops{list-style:none;margin:0;padding:0}
 .busiest-stops li{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:9px 0;border-bottom:1px solid var(--line);font-size:14px}
 .busiest-stops li:last-child{border:0}
@@ -31,7 +29,7 @@ footer{display:flex;justify-content:space-between;gap:12px;padding:16px 0 28px;c
 .busiest-stops strong{white-space:nowrap;font-variant-numeric:tabular-nums}
 .traffic-key{display:flex;align-items:center;gap:8px;flex-wrap:wrap;color:var(--muted);font-size:12px;margin:5px 0 0}.traffic-ramp{display:inline-block;width:100px;height:7px;border-radius:5px;background:linear-gradient(90deg,#138545 0%,#ffbf00 50%,#e8a100 72%,#b52232 100%)}
 .selected-stop-heading{display:flex;align-items:center;min-width:0;gap:8px;flex:1}.selected-stop-heading>div{min-width:0;flex:1}
-.selected-stop-otter{display:block;width:112px;height:96px;flex:0 0 112px;background:url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMgAAADICAYAAACtWK6eAAAAAXNSR0IArs4c6QAAA5xJREFUeJzt3D+PlEUAx/HfGisKcpGghYaGhojRgliJjcTG0KqvQGNlQudLsDPRxthhia2xMVTCC9CIoaExNkowhMJ2LXA8b9x5/ix37M7u51Nd9s+zs5u757szs3sJAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADDPYtMDYDcsl8t/f5xy+8Vi0cXv3jObHgBss2c3PQB2TilDXZIuilFTEBigIIcmvXd+Ws6fPb1Iknv3H216KOuqS7KsLu+CgsCAvSvI+bOnkyT37j9aWYzP3nvjqY6n5dqN262iTToDnzs4lST59eFfa5Xx3MGpxT/3n3vXscfrqiQKAgO6+Cs+JkfObNtSiqmu3bi91v0+uXIxSfLCmYNJt//9wcMkyac37xy5/MLzj+dEd/9YPSf6zz7IJJ1sgygIDOnjz3g9Wz3HWFc5w081tRxjj1eKMlaSXaMgMGBnCtJaneq9GNtiX0uiIDBgFwqy0WLUq0vbXqzWatjYuOu5z76UREFgQM8F2cq5RjlDz91/mKuc0acevy7H2xcuJ0m+v3sryeHrV5eiPv6+lURBYEA3BXntpTNJkh9/e7CV5agdV0nqUrT2Qcr1r791KUly+aPPj1zfep1a4xx7nFZJ0tHv1BQKAgO6+TRvKcdxFaM+c9ZOau4wpnXmri+/+u6Vlbery9E6Tnl+rcK15h5zd/J7pyAwoIeCnMg3/UqJxj4lu25hyv3Ke/PWceaqy9Eqxp8/fJUkee7ND1deP7YKVl6X8jqNzU12lYLAgB5WHJbJye8rFK3vQ9TmFuFJj9cqR12qUo7i+hfXk7T3N+qSlHLU+ySt8ZXHfYJvIG41BYEBPcxBjpi7gzxXOW69Wjaw7j+onHnH5iRT5yp1OWrvf/B1kuSdV5crx90qR1Ge93c/DQ7jf3atHIWCwIDuClKcdElqrTNtrfWevtYq0NxVr/o4Zc6QPJ5DXHoxK8cztp80de6xq5/BKhQEBnSzilUb25+YWpi5n16da2y1qGjNSW59+fHK47bmInVRyv1fvvhKksN9kbLa9cudn5Mk335zc9Lz2ZdyFAoCA3ooSG2r/ofuvtmXchQKAgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADH6G82t00LoWmFhgAAAABJRU5ErkJggg==") center/144px 144px no-repeat;image-rendering:pixelated;pointer-events:none}
+.selected-stop-otter{display:block;width:128px;height:112px;flex:0 0 128px;margin-right:16px;background:url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMgAAADICAYAAACtWK6eAAAAAXNSR0IArs4c6QAAA5xJREFUeJzt3D+PlEUAx/HfGisKcpGghYaGhojRgliJjcTG0KqvQGNlQudLsDPRxthhia2xMVTCC9CIoaExNkowhMJ2LXA8b9x5/ix37M7u51Nd9s+zs5u757szs3sJAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADDPYtMDYDcsl8t/f5xy+8Vi0cXv3jObHgBss2c3PQB2TilDXZIuilFTEBigIIcmvXd+Ws6fPb1Iknv3H216KOuqS7KsLu+CgsCAvSvI+bOnkyT37j9aWYzP3nvjqY6n5dqN262iTToDnzs4lST59eFfa5Xx3MGpxT/3n3vXscfrqiQKAgO6+Cs+JkfObNtSiqmu3bi91v0+uXIxSfLCmYNJt//9wcMkyac37xy5/MLzj+dEd/9YPSf6zz7IJJ1sgygIDOnjz3g9Wz3HWFc5w081tRxjj1eKMlaSXaMgMGBnCtJaneq9GNtiX0uiIDBgFwqy0WLUq0vbXqzWatjYuOu5z76UREFgQM8F2cq5RjlDz91/mKuc0acevy7H2xcuJ0m+v3sryeHrV5eiPv6+lURBYEA3BXntpTNJkh9/e7CV5agdV0nqUrT2Qcr1r791KUly+aPPj1zfep1a4xx7nFZJ0tHv1BQKAgO6+TRvKcdxFaM+c9ZOau4wpnXmri+/+u6Vlbery9E6Tnl+rcK15h5zd/J7pyAwoIeCnMg3/UqJxj4lu25hyv3Ke/PWceaqy9Eqxp8/fJUkee7ND1deP7YKVl6X8jqNzU12lYLAgB5WHJbJye8rFK3vQ9TmFuFJj9cqR12qUo7i+hfXk7T3N+qSlHLU+ySt8ZXHfYJvIG41BYEBPcxBjpi7gzxXOW69Wjaw7j+onHnH5iRT5yp1OWrvf/B1kuSdV5crx90qR1Ge93c/DQ7jf3atHIWCwIDuClKcdElqrTNtrfWevtYq0NxVr/o4Zc6QPJ5DXHoxK8cztp80de6xq5/BKhQEBnSzilUb25+YWpi5n16da2y1qGjNSW59+fHK47bmInVRyv1fvvhKksN9kbLa9cudn5Mk335zc9Lz2ZdyFAoCA3ooSG2r/ofuvtmXchQKAgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADH6G82t00LoWmFhgAAAABJRU5ErkJggg==") center/144px 144px no-repeat;image-rendering:pixelated;pointer-events:none}
 .selected-stop-otter[data-state="sleep"]{animation:otter-sleep 1.8s steps(1,end) infinite}
 .selected-stop-otter[data-state="run"]{background-image:url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMgAAADICAYAAACtWK6eAAAAAXNSR0IArs4c6QAABVhJREFUeJzt3TuIHHUAx/HfSl4aDYkxKhii4oOgolgbK7GxtLDUTmxEbMRGsBK1EbUUBBtBW+0kXSxFBSM+8EGIoMZgjA80ORKL8693485jd2dv524/n+Zy+5idud3b7/3nP7NJAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADaTUQ/LuLj2m5sO7BklyVenzvawaFisSxa9AjBkvRXkpYfuSZI8+fb7665UFDYzBYEGvRekqlqUuw7uHyXJxydP9/DQMF8KAg1mLshdB/cnST4+ebqxJEUpirEJm4GCQIM+xiBJpi/JmvsbmzA4CgINeitIMWlJiq06NrnpwJ4kyVenzl5suelSOLT3slGSnDjzx6JXpRMFgQa9F6SYtSTFUIsyaRm6bn9XP5w+M9Htr9m/d+z9yuWzLr+r548e72U5G/W6UBBoMLeCFNOWpFhUUboWou8yLIu6QnUtXfV18e/trrhqlCQ//PrTzOuYKAg0mntBillLUvRdlLZSKEQ/qs9b13myp++7vfF2H3y3b9337312rPyzl9e2gkCDDStI0VdJirq/RevKUlcMpZiP8vzcf/jIussfuHP80O6Rxx9Z9/0br76R5P9jkmo53nrt4STJlfc+Wi5SEJi3DS9IUS1J+Vuzbr/8pOrKUijGxqp7PqrPQ7UgxYvPvjz28qeefSJJ8unxT5IkRx57pVylIDBvCytIcfjq1THBZz+enUtJGLa6YnQ1phyFgsC8LbwgRV1JiqEWpeuxTfN+/KH+fKqmLUYpRdW8ylEoCDQYTEGKoZek7hiicpSqvWOr+hpb1Jl3OQoFgQaDK0gxtJKUctSdz7DR5Vj02KfOpOWYYGxRZ66vYQWBBoMtSNFWkmJe76CTHoU6b0MpR1spqmW47fY7xl5fV4q7b71ulCQffvHd1OvYBwWBBoMvSFEtSdF2vkBRfadtmz9oOx9hUWOgaR9/1vmStmPbpjWUUtRREGiwaQpSdWjvZUmSE2f+mKgoZS9U3V6xunJsVDHm9Wkibdq2r+veqRdef2eUJMc+/DxJ8v5HX8y4ZoulINBg0xakatKi1JWkevlQytHX50m1FbZue6eYGR8l687w25QUBBpsW/QK9GXNZ72Okv+K8vzR44P6TNzq3qQZyjFR/ctewBM//54kObRv96B+LkOlINBgyxSkqlqUqmphus6ndNVWhrajgseYarzYsF1leY0lmXbssVUoCDTYUr/t0zhy44EkybFvTvVy1PAUZagz03MzphyNpahu5wTlGLuem33vVaEg0GBpC1LeYev26vRVjuLY1z+uzjB/c2qi5U6qazlmmO/Y0sWoUhBosHQFaXuH7bscafkZ79yxPUmyq3zduWPd9W1H0Va3Z/u21R2T51dWOm1XQzEa13urFqNKQaDBlp0Hqeq7HB201flikvx17nySZO8Vuye6fzmz8c+/ziVJfvlt9Ri08ysrSboX4/uT34+S5NqD1469/bKUoo6CQIOlKcgavZSjw9ij07FOYx5/onHhrp07Lv7zte4moyS5/ubrkyTffvltkuSGW25I8l85lr0UdRQEGixjQXrRVp62/8W16tz5lVGS7Ni++pRMcA54p+I8+NybXZfHGgoCDZZmHmTWGea+VQuz+9JdoyR55t0PNuTx6UZBoMHSFKRoOD9iLvMipRT79lw+SpILFy4kSf78Z/6jzIMUfZ17Tj8UBAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB69DdYVdv+ZQFWJgAAAABJRU5ErkJggg==");animation:otter-run .36s steps(1,end) infinite}
 .selected-stop-otter[data-state="stand"]{background-image:url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMgAAADICAYAAACtWK6eAAAAAXNSR0IArs4c6QAABUNJREFUeJzt3U+IlGUAx/HfRBAYyZJ/llC8WCIamkUn7WDSRYJO1S1PRZeKLtHRo3SJ6hJ1slt1CrqJeEiPmUKKmF7CiPVPiFHQaTrok7uvM8/M7Ly779J8Pid3dmb2hXHe7zzP877vJAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADCuXtcbMOvmH9uYJFn482Y/SXY9Md9Lkou/L/QneZ6nNm3sJckvN242H+c1nsJDXW8ArGX2Lt3rJ8lLOw8kSU5cOp0k+fi1/UmShVu3l9x5fsPcwNuPnbyQQc8Tr/FUFAQq7F26t6Qgh/dMNPQYWpJFvMZTUBCoeLjrDZh1ZfbpxKXT/SQ5vGf/WI9rlmMA5WiBgkCFgnSsrFt8eGh3kuT9b84keXAWq8xeld+X+7/86qEkyfffnlytTZ4pCgIVPqd2ZP8zO5IkZ85d7if3i1EMW/8onn/xuSTJgbc/TZKc/vzdJT/v27GllyQ/Xf6t3Q2fMQoCFQrSnX6S/PHDF0mS19/8auCdvv7yjSTJ8c+OJ0mOvHMkSfL4C28luV+OplKSeI2noiBQYRarYxcv/Jzk/gp6c5bqo6OfJEk+OPpektHloF0KAhU+n3bk4LNPJklOnb0y0cFX45bDGKQdCgIVxiAdOXX2Svln2cMvmdUapYxdRtm3Y0sS6yHLpSBQ4fPpGvHKwbsr49+d+rHVkhiLTEdBoMJeZY1pHqM1bUkUZDoKAhVmsdaYM+cud70JLKIgUOENAhXeIFDhDbLG7H9mx38zWXTPGwQqzGKtMZOufxS7dj+dZPh6iGOylkdBoEJB/ucWXe2knHdiRX0CCgIV3iBrxPZN67N90/quN4MGbxCoMAbp2N6tG5Ik56/dGniFRbqlIFChIB1puxzjnqO+bW5dkuTX239P9fdmhYJAhYKssjJTNW45ypUUy/3KtXknVa7UeOzkhX6S7Ny8vpckl67fWdbzzQoFgQoFWWHNscbVG3f32MPK0bx6e9uzWkoyGQWBCgVZISu1vlHKMu7RvsO+u7BZkjhGayAFgQoFadm05Rg29ijfG9Isx7jrH6NYHxlMQaBCQVrS9TFVzbFG+f70YycvLLm9jD2aPxuLDKYgUGFv0Z5Wy1HGHEXzect6SfkOw2FKQTY++kgvSW7+9U8/ebAki0rj/8QiCgIV9hZTKsdWXb1xp5Oxx8Kt29XfN8uwc/Pd7b10/c6S70a0oj6YgkCFgkxvTZdj29y6XmJ9Y7kUBCqsg3SszFaVWaX5DXPV+48qR5NyTEdBoEJBlmnR7NVUz1PGLpOWhNWhIFBhFmtCK33M1bCSjDv2KLNX1jXaoSBQYQwypq6O1p20HGXdQznaoSBQoSAjdH2ex6Sse7RLQaBCQYZYbjnKLNRqlcYxVytLQaBCQRqWW44y21TWL1a6JM1zzZVjZSgIVFhJv2fSckxwJl8GPV+zMM0V9FHPu+hqJOVXXssVoCBQMfNjkHKO9qhyjNrDN4sxyqTlKBztu7oUBCpmviDl6h6j9uDD9vgDrjvVfGi/eUMyfAwzrESjtq+t81NYSkGgYuYLMqlmSYpyxcJJz8NolmjA4wcWaMD29JNk79YNvSQ5f+3WWH+fOgWBipmfO29eaXDYmXzNWaPm7eXn5rrEuFdeHPb4YdvXVLZjUdlm/rVtg4JAhb3MPcOuWduCXvLgSv24jyuWsX1e2xYoCAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAC06F/rMP28VjBH/QAAAABJRU5ErkJggg==");animation:otter-stand 3.2s steps(1,end) infinite}
@@ -74,7 +72,6 @@ footer{display:flex;justify-content:space-between;gap:12px;padding:16px 0 28px;c
       <section id="stop-details" aria-labelledby="selected-stop-name" hidden>
         <div class="panel-title">
           <div class="selected-stop-heading"><div><h2 id="selected-stop-name"></h2><p class="sub" id="selected-stop-code"></p></div></div>
-          <button type="button" class="clear-stop" id="clear-stop" hidden>Clear selection</button>
         </div>
         <dl class="stop-counts">
           <div><dt>Boardings</dt><dd id="selected-boardings"></dd></div>
@@ -238,7 +235,7 @@ function decodeRouteShape(encoded){
 function createStopMap(root) {
   const canvas=root.querySelector("canvas"), ctx=canvas.getContext("2d");
   const tileSize=256, dotRadius=3;
-  const busiest=$("#busiest-stops-panel"), stopDetails=$("#stop-details"), clearStop=$("#clear-stop");
+  const busiest=$("#busiest-stops-panel"), stopDetails=$("#stop-details");
   const tripSummary=$("#trip-summary"), destinations=$("#selected-destinations"), destinationList=$("#selected-destination-list");
   const otter=$("#selected-stop-otter"), reducedMotion=matchMedia("(prefers-reduced-motion: reduce)");
   let otterState="sleep", otterTransition=null;
@@ -352,7 +349,6 @@ function createStopMap(root) {
     archive=null;
     busiest.hidden=Boolean(point);
     stopDetails.hidden=!point;
-    clearStop.hidden=!pinned;
     updateOtter();
     if(!point){
       requestDraw();
@@ -490,7 +486,6 @@ function createStopMap(root) {
   root.querySelector("[data-zoom-in]").onclick=()=>zoomBy(1);
   root.querySelector("[data-zoom-out]").onclick=()=>zoomBy(-1);
   root.querySelector("[data-reset]").onclick=reset;
-  clearStop.addEventListener("click",()=>{pin(null);canvas.focus({preventScroll:true})});
   document.addEventListener("click",event=>{
     if(pinned&&!event.target.closest("#map, #stop-sidebar, #map-metric, [data-month]"))pin(null);
   });
@@ -518,7 +513,7 @@ function createStopMap(root) {
       center=[...point.point];zoom=12;pinned=point;hovered=null;
       show(point);
       root.scrollIntoView({block:"nearest"});
-      if(keyboard)clearStop.focus({preventScroll:true});
+      if(keyboard)canvas.focus({preventScroll:true});
     }
   };
 }
