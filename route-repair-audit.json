@@ -1,0 +1,35 @@
+{
+  "unit": "directed pair-month renderings",
+  "months": {
+    "2026-08": {
+      "before": 323585,
+      "direct": 310292,
+      "estimate": 9976,
+      "partial": 1,
+      "fallback": 3316,
+      "generatedNetwork": 9750,
+      "tripsOnRepairedPairs": 59791173
+    },
+    "2026-09": {
+      "before": 320880,
+      "direct": 308740,
+      "estimate": 9535,
+      "partial": 1,
+      "fallback": 2604,
+      "generatedNetwork": 9331,
+      "tripsOnRepairedPairs": 56480407
+    },
+    "2026-10": {
+      "before": 325029,
+      "direct": 308990,
+      "estimate": 13017,
+      "partial": 1,
+      "fallback": 3021,
+      "generatedNetwork": 12803,
+      "tripsOnRepairedPairs": 57911865
+    }
+  },
+  "uniqueRepairedPairs": 352413,
+  "uniqueFallbackPairs": 5569,
+  "networkPolicy": "At most two transfers at identical stop codes, consecutive anchors within 90 m, no same-service run reset; path <=60 km and <=4 times straight-line distance +2 km."
+}
